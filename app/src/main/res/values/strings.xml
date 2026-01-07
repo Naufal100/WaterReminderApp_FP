@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Water Reminder App</string>
+    <string name="current_hydration">Current Hydration</string>
+    <string name="unit_ml">ml</string>
+    <string name="percentage_format">%d%% of %dml</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_edit">Edit</string>
+    <string name="nav_history">History</string>
+</resources>
